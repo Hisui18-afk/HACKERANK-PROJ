@@ -1,0 +1,2 @@
+Explanation:
+This function finds the minimum number of deletions required to make all elements in the array arr equal. It counts the frequency of each number, tracks the highest frequency, and subtracts this from the total array length. The result is the minimum number of deletions needed.

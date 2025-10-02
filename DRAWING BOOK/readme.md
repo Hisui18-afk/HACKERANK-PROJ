@@ -1,0 +1,1 @@
+This function calculates the minimum number of page turns required to reach page p in a book with n pages. It computes the number of turns from the front (fromFront) and from the back (fromBack), then returns the smaller of the two values.

@@ -1,0 +1,2 @@
+Explanation:
+This function rotates the array a to the right by k positions and then answers queries about the values at specific indices after rotation. It creates a new array where each element from the original array is placed at its new rotated position. Finally, it returns the values at the indices specified in queries.

@@ -1,0 +1,2 @@
+Explanation:
+This function simulates cutting sticks. In each round, it records how many sticks remain, finds the shortest stick, and cuts that length from all sticks. Sticks that reach zero are removed. The process repeats until no sticks remain, and the function returns an array of the number of sticks before each cut.

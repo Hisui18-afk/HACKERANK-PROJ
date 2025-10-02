@@ -1,0 +1,2 @@
+Explanation:
+This function determines if a class is canceled based on student arrival times. It counts how many students arrived on time (arrival time ≤ 0). If the number of on-time students is greater than or equal to the threshold k, the class is not canceled ("NO"); otherwise, it is canceled ("YES").

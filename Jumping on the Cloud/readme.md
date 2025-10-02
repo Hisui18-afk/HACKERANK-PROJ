@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the minimum number of jumps needed to reach the end of a cloud array c, where you can jump either 1 or 2 clouds at a time, but only onto safe clouds (represented by 0). It checks if a double jump is possible and safe; if so, it jumps 2 clouds, otherwise it jumps 1. Each jump increments the jump counter. The function returns the total number of jumps required.

@@ -1,0 +1,1 @@
+This function calculates the minimum and maximum sums that can be obtained by summing exactly four out of five integers in the array arr. It first computes the total sum of all elements. Then, it subtracts the largest element to get the minimum sum, and subtracts the smallest element to get the maximum sum. Finally, it prints both sums separated by a space.

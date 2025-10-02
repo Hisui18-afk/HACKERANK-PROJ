@@ -1,0 +1,1 @@
+This function finds the most frequently sighted bird type in the array arr. It counts how many times each bird type appears using an object called frequency. Then, it checks which bird type has the highest count. If there is a tie, it chooses the bird type with the smallest ID. The function returns the ID of the most common bird type as an integer.

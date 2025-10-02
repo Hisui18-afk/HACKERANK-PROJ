@@ -1,0 +1,1 @@
+This function calculates the ratios of positive, negative, and zero values in the array arr. It counts how many elements are positive, negative, or zero, then divides each count by the total number of elements to get the ratio. Finally, it prints each ratio rounded to six decimal places.

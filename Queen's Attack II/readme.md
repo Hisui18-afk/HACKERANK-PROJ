@@ -1,0 +1,2 @@
+Explanation:
+This function calculates how many squares a queen can attack on an n x n chessboard, given her position and the locations of obstacles. It checks all eight possible directions the queen can move. For each direction, it moves step by step until it hits the edge of the board or an obstacle, counting each attackable square. The total count is returned.

@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the total number of likes an advertisement receives over n days. Each day, the ad is shared with a number of people. Half of them (rounded down) like the ad, and each person who likes it shares it with three new people the next day. The function keeps track of the total likes and updates the number of shares for each day, returning the final total.

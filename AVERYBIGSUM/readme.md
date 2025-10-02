@@ -1,0 +1,1 @@
+This function calculates the sum of all numbers in the array ar, which may contain very large integers. It uses JavaScript's BigInt type to handle large values safely. The function loops through each element, adds it to the running total, and finally returns the sum as a string to avoid issues with very large numbers.

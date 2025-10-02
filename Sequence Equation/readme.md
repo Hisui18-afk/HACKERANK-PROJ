@@ -1,0 +1,2 @@
+Explanation:
+This function solves the sequence equation problem. For each integer x from 1 to n, it finds the position of x in the array p, then finds the position of that position in p again. The result for each x is stored in an array and returned. This effectively computes y such that [p[p[y]] = x](http://vscodecontentref/6) for each x

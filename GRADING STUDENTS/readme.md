@@ -1,0 +1,1 @@
+This function rounds student grades according to specific rules. If a grade is less than 38, it is not rounded. For grades 38 and above, it finds the next multiple of 5. If the difference between the grade and this multiple is less than 3, the grade is rounded up to that multiple; otherwise, it remains unchanged.

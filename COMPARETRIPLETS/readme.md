@@ -1,0 +1,1 @@
+This function compares two arrays, a and b, element by element. For each position, if the value in a is greater than the value in b, Alice's score (scoreA) is increased by one. If the value in b is greater, Bob's score (scoreB) is increased by one. If the values are equal, neither score changes. The function returns an array containing both scores.

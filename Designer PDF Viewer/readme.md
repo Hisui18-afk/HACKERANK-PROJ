@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the area needed to highlight a word in a PDF viewer. Each letter has a specific height given in array h. For each character in the word, the function finds its height and keeps track of the maximum height. The area is then calculated by multiplying the maximum height by the length of the word.

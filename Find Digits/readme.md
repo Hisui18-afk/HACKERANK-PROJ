@@ -1,0 +1,2 @@
+Explanation:
+This function counts how many digits in the integer n evenly divide n. It converts n to a string and checks each digit. If the digit is not zero and divides n with no remainder, the count is incremented. The function returns the total count of such digits.

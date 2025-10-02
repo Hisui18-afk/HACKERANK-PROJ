@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the rank for each of the player's scores on a leaderboard. It first removes duplicate scores from the ranked list to get unique ranks. For each player's score, it compares the score to the unique ranks from the lowest to highest, updating the rank index until the player's score fits in the correct position. The player's rank is then added to the results. The function returns an array of ranks for all player scores

@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the height of the Utopian Tree after n growth cycles. The tree doubles its height in spring (even cycles) and increases by one in summer (odd cycles). Starting from a height of 1, the function loops through each cycle, applying the correct growth rule, and returns the final height.

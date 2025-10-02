@@ -1,0 +1,1 @@
+This function calculates the absolute difference between the sums of the primary and secondary diagonals of a square matrix arr. It loops through each row, adding the value from the primary diagonal (arr[i][i]) and the secondary diagonal (arr[i][n - 1 - i]). After summing both diagonals, it returns the absolute difference between them.

@@ -1,0 +1,2 @@
+Explanation:
+This function counts how many apples and oranges fall on Sam's house. It calculates the landing position of each apple and orange by adding their distance to their respective tree's position (a for apples, b for oranges). If the fruit lands within the range [s, t] (Sam's house), it is counted. The function prints the number of apples and oranges that land on the house.

@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the library fine for returning a book late. If the book is returned in a later year than expected, the fine is 10,000. If it's the same year but a later month, the fine is 500 times the number of late months. If it's the same month and year but a later day, the fine is 15 times the number of late days. If the book is returned on time or early, the fine is 0.

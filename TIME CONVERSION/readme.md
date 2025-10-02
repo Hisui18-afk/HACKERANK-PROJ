@@ -1,0 +1,1 @@
+This function converts a time from 12-hour AM/PM format to 24-hour format. It extracts the period (AM or PM) and splits the time into hours, minutes, and seconds. If the period is PM and the hour is not 12, it adds 12 to the hour. If the period is AM and the hour is 12, it changes the hour to "00". Finally, it returns the time in 24-hour format.

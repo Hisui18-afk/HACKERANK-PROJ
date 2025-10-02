@@ -1,0 +1,2 @@
+Explanation:
+This function counts the number of pairs in the array ar whose sum is divisible by k. It checks every unique pair of elements (where i < j), adds them, and if their sum is divisible by k, it increments the count. The final count is returned.

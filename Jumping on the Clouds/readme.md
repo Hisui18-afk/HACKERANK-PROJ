@@ -1,0 +1,2 @@
+Explanation:
+This function simulates a game where a player jumps through clouds in a circle. Starting with 100 energy, the player jumps k clouds at a time. Each jump costs 1 energy, and landing on a thundercloud (represented by 1 in array c) costs an additional 2 energy. The process repeats until the player returns to the starting position. The function returns the remaining energy.

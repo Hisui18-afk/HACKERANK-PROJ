@@ -1,0 +1,2 @@
+Explanation:
+This function counts how many times the letter 'a' appears in the first n characters of an infinitely repeated string s. It calculates how many full repeats of s fit into n, counts the 'a's in those repeats, then adds the 'a's in the remaining substring. The total is returned.

@@ -1,0 +1,2 @@
+Explanation:
+This function finds the length of the longest subarray where the absolute difference between any two elements is at most 1. It creates a set of unique numbers from the array a. For each unique number, it counts how many elements in a are equal to that number or to that number plus one. It keeps track of the maximum count found and returns it as the answer.

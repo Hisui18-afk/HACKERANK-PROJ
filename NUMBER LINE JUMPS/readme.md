@@ -1,0 +1,2 @@
+Explanation:
+This function determines if two kangaroos, starting at positions x1 and x2 with jump distances v1 and v2, will land on the same spot after the same number of jumps. If the first kangaroo jumps slower or at the same speed as the second, they will never meet, so it returns "NO". Otherwise, it checks if the difference in their starting positions is evenly divisible by the difference in their jump distances. If so, they will meet ("YES"); if not, they won't ("NO").

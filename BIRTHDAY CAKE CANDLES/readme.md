@@ -1,0 +1,1 @@
+This function finds out how many candles on the birthday cake are the tallest. It first determines the maximum height among all candles. Then, it counts how many candles have that maximum height and returns the count.

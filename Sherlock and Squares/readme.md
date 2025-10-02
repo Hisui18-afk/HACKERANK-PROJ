@@ -1,0 +1,2 @@
+Explanation:
+This function counts how many perfect squares exist between two numbers a and b (inclusive). It calculates the smallest integer whose square is at least a (start) and the largest integer whose square is at most b (end). The difference end - start + 1 gives the count of perfect squares in the range. If the result is negative, it returns 0.

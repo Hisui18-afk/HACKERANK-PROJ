@@ -1,0 +1,2 @@
+Explanation:
+This function determines which prisoner will receive the last sweet. Starting from seat s, it distributes m sweets among n prisoners in a circle. The formula calculates the final position by adjusting for the starting seat and wrapping around using modulo. The result is the seat number of the unlucky prisoner.

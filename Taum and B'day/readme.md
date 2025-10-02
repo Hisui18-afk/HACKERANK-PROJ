@@ -1,0 +1,2 @@
+Explanation:
+This function calculates the minimum cost to buy b black gifts and w white gifts. Each gift has a direct cost (bc for black, wc for white), but you can also buy one color and convert it to the other for an extra cost z. The function finds the cheapest way to buy each color, then multiplies by the number of gifts needed and returns the total cost.

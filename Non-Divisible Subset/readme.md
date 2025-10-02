@@ -1,0 +1,2 @@
+Explanation:
+This function finds the size of the largest subset of S such that the sum of any two numbers in the subset is not divisible by k. It counts how many numbers have each possible remainder when divided by k. For remainder 0, only one number can be included. For each pair of remainders r and k - r, it includes the larger count from either group. If k is even, only one number with remainder k/2 can be included. The function returns the total count.

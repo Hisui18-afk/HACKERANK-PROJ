@@ -1,0 +1,4 @@
+SUPER REDUCED STRING
+
+Exp.
+In this activity, I used a stack to solve the problem. I started with an empty stack and then went through the string one character at a time. Each time, I checked if the last character in the stack was the same as the current one. If it was, I removed it, and if not, I added the character into the stack. This way, whenever there were two letters beside each other that matched, they would cancel out. After I finished looping through the whole string, I just checked the stack. If nothing was left, I returned “Empty String,” but if there were still letters, I combined them to form the final answer.
